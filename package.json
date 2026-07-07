@@ -1,0 +1,25 @@
+{
+  "name": "aetherflow-landing-page",
+  "version": "1.0.0",
+  "description": "Next-gen AI-powered workspace landing page for AetherFlow.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "landing-page",
+    "responsive",
+    "vanilla-js",
+    "css3",
+    "html5",
+    "dark-mode",
+    "glassmorphism"
+  ],
+  "author": "DevRise Intern",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
